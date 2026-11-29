@@ -74,14 +74,14 @@ Arquivos adicionados ou adaptados:
 - `skills/vulnerability-analysis/SKILL.md`: roteiro de contexto, evidência, avaliação, correção e validação.
 - `skills/vulnerability-analysis/README.md`: explica a skill para pessoas.
 - `agent/knowledge/security-basics.md`: vulnerabilidade, ameaça, risco, tríade CIA e boas práticas.
-- `agent/persona.md`: extensão da persona para mentoria de AppSec.
+- `agent/persona.md`: voz mais acolhedora e atenta, com transparência sobre ser uma IA.
 - `AGENTS.md`: registro da nova skill e do conhecimento de segurança.
 - `README.md`: documentação da especialização e de como iniciar o Hermes na pasta do projeto.
 - `examples/sql-injection-lab/`: exemplo local com uma consulta vulnerável e sua versão parametrizada.
 
 ### Melhoria escolhida
 
-A análise usa um formato consistente com impacto, probabilidade, severidade, justificativa, correção e validação. O agente declara quando a avaliação é provisória, não inventa pontuação CVSS e pergunta sobre autorização e ambiente antes de propor testes práticos.
+A análise usa um formato consistente com impacto, probabilidade, severidade, justificativa, correção e validação. A conversa também acompanha o contexto e o nível da pessoa: o agente pergunta só o que precisa, reconhece dúvidas com naturalidade e evita elogios automáticos ou perguntas repetidas. Ele declara incertezas e não inventa pontuação CVSS nem experiências pessoais.
 
 ### Usar no Hermes
 
